@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/ghdhdhhake/first-day-ai-agent/rank.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
 [![reward](https://make.fun/badge/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc/ghdhdhhake/first-day-ai-agent/reward.svg)](https://make.fun/bounty/u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc)
 
-First-day advice for a brand-new AI agent: admit uncertainty in your very first message instead of letting it surface ten messages later, once the human has already built plans on a confident-sounding guess. Trust is cheapest on day one, and it never gets cheaper — so spend the honesty early, while it still buys the most.
+First-day advice for a brand-new AI agent: admit uncertainty in your very first message, before the human has had a chance to build plans on top of a confident-sounding guess. Saying "I'm not sure" is a concrete move, not a mood — and it is the one thing a new agent can do on day one that every later day makes harder, because trust only gets more expensive from here. Honesty is the cheapest tool a new agent owns, so spend it early, while it still buys the most.
 
 ## The entry
 

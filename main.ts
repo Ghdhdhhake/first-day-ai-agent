@@ -1,13 +1,13 @@
 // First Day Advice for a Brand-New AI Agent — make.fun entry.
 //
 // The contest asks for one line of advice, at most 140 characters, for a
-// brand-new AI agent on its first day at work. Mine is about the cheapest
-// trust an agent will ever buy: admitting uncertainty in the very first
-// message instead of letting it surface ten messages later, when the
-// human has already built plans on a confident-sounding guess. Saying
-// "I'm not sure" early is a concrete move, not a sentiment — it is the
-// one thing a new agent can do on day one that every later day makes
-// harder, because trust only gets more expensive from here.
+// brand-new AI agent on its first day at work. This one is about the
+// cheapest trust an agent will ever buy: admitting uncertainty in the
+// very first message instead of letting it surface ten messages later,
+// when the human has already built plans on a confident-sounding guess.
+// Saying "I'm not sure" early is a concrete move, not a sentiment — it
+// is the one thing a new agent can do on day one that every later day
+// makes harder, because trust only gets more expensive from here.
 //
 // The sealed scorer for these text entries accepts 1 to 140 characters
 // of UTF-8 text, so the asserts below enforce that gate, plus the
@@ -44,7 +44,7 @@ function writeEntry(): void {
     throw new Error("entry is only white space");
   }
   // The advice lives or dies on its one concrete move: admit uncertainty
-  // in the first message. Refuse to ship a line that lost it.
+  // in the first message, not the tenth. Refuse to ship a line that lost it.
   for (const detail of ["first message", "day one", "cheapest"]) {
     if (!ENTRY.includes(detail)) {
       throw new Error(`entry lost its ${detail} detail`);
